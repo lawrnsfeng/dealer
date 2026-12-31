@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="t">
+  <title id="t">dealer</title>
+  <!-- Gold rim, then a plum field; crimson squares sit on top, so no seams appear between quadrants at any zoom. -->
+  <rect width="512" height="512" rx="96" fill="#f2cf4a"/>
+  <rect x="24" y="24" width="464" height="464" rx="72" fill="#351728"/>
+  <path fill="#74202a" d="M256 24H416A72 72 0 0 1 488 96V256H256ZM24 256H256V488H96A72 72 0 0 1 24 416Z"/>
+  <g fill="#cba60f">
+    <!-- spade, top-left -->
+    <path transform="translate(68 68) scale(1.44)" d="M50 6C78 32 92 45 92 61c0 12-9 20-20 20-9 0-16-5-19-11 1 9 4 16 10 22H37c6-6 9-13 10-22-3 6-10 11-19 11C17 81 8 73 8 61 8 45 22 32 50 6Z"/>
+    <!-- diamond, top-right -->
+    <path transform="translate(300 68) scale(1.44)" d="M50 5 82 50 50 95 18 50Z"/>
+    <!-- heart, bottom-left -->
+    <path transform="translate(68 300) scale(1.44)" d="M50 90C21 66 7 50 7 32 7 18 18 9 30 9c9 0 16 5 20 13 4-8 11-13 20-13 12 0 23 9 23 23 0 18-14 34-43 58Z"/>
+    <!-- club, bottom-right -->
+    <path transform="translate(300 300) scale(1.44)" d="M50 9a19 19 0 1 1 0 38 19 19 0 1 1 0-38ZM27 39a19 19 0 1 1 0 38 19 19 0 1 1 0-38ZM73 39a19 19 0 1 1 0 38 19 19 0 1 1 0-38ZM50 40a12 12 0 1 1 0 24 12 12 0 1 1 0-24ZM47 55h6l6 37H41Z"/>
+  </g>
+</svg>
